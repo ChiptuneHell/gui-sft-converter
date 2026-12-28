@@ -1,0 +1,58 @@
+{
+  "episodes": 50,
+  "frames": 330,
+  "actions": {
+    "open_app": 23,
+    "wait": 19,
+    "click": 167,
+    "navigate_back": 13,
+    "scroll": 32,
+    "input_text": 25,
+    "long_press": 1
+  },
+  "shapes": {
+    "('open_app', ('action_type', 'app_name'))": 23,
+    "('wait', ('action_type',))": 19,
+    "('click', ('action_type', 'x', 'y'))": 167,
+    "('navigate_back', ('action_type',))": 13,
+    "('scroll', ('action_type', 'direction'))": 32,
+    "('input_text', ('action_type', 'text'))": 25,
+    "('long_press', ('action_type', 'x', 'y'))": 1
+  },
+  "sizes": {
+    "(1080, 2400)": 325,
+    "(1440, 3120)": 5
+  },
+  "issues": [],
+  "examples": {
+    "open_app": {
+      "action_type": "open_app",
+      "app_name": "Zoho Meeting"
+    },
+    "wait": {
+      "action_type": "wait"
+    },
+    "click": {
+      "action_type": "click",
+      "x": 540,
+      "y": 390
+    },
+    "navigate_back": {
+      "action_type": "navigate_back"
+    },
+    "scroll": {
+      "action_type": "scroll",
+      "direction": "down"
+    },
+    "input_text": {
+      "action_type": "input_text",
+      "text": "Welsh cakes"
+    },
+    "long_press": {
+      "action_type": "long_press",
+      "x": 117,
+      "y": 654
+    }
+  },
+  "scope": "first 50 records of shard 0; all read TFRecord CRCs and PNGs checked"
+}

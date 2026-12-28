@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solvebind"
+version = "0.7.0"
+description = "A benchmark-neutral GUI agent framework for rollouts, trajectory collection, and evaluation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "Pillow>=10",
+]
+
+[project.optional-dependencies]
+androidcontrol = ["tfrecord>=1.14.7", "google-crc32c>=1.5"]
+
+[project.scripts]
+solvebind = "solvebind.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["solvebind*", "benchmarks*"]
+
+[tool.setuptools.package-data]
+"benchmarks.hll.web.captcha" = ["images/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
